@@ -1,0 +1,302 @@
+
+/* ---------- 1. cores e fontes ---------- */
+:root {
+  --creme: #fdf6f2;
+  --rosa-claro: #ffd8f3;
+  --rosa: #cfb6c9;
+  --rosa-escuro: #a38997;
+  --cinza: #a9a9ae;
+  --cinza-escuro: #6f6f76;
+  --cinza-texto: #55555c;
+
+  --fonte-titulo: "Sacramento", cursive;
+  --fonte-escrita: "Caveat", cursive;
+  --fonte-texto: "Quicksand", sans-serif;
+}
+
+/* ---------- 2. estrutura e responsividade ---------- */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--fonte-texto);
+  color: var(--cinza-texto);
+  line-height: 1.6;
+  background-color: var(--creme);
+  background-image:
+    linear-gradient(rgba(228, 22, 108, 0.12) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(143, 91, 95, 0.12) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+a {
+  color: inherit;
+}
+
+.topo {
+  background: var(--rosa-claro);
+  color: var(--rosa-escuro);
+  font-family: var(--fonte-escrita);
+  font-size: 1.1rem;
+  padding: 6px 20px;
+}
+
+.cabecalho {
+  text-align: center;
+  padding: 50px 20px 40px;
+}
+
+.logo {
+  font-family: var(--fonte-titulo);
+  font-weight: 400;
+  font-size: clamp(3rem, 9vw, 5.5rem);
+  line-height: 1;
+  color: var(--rosa-escuro);
+}
+
+.subtitulo {
+  margin-top: 18px;
+  color: var(--cinza-escuro);
+}
+
+.menu {
+  background: var(--cinza);
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px 40px;
+  padding: 16px 20px;
+  border-bottom: 6px dotted var(--creme);
+}
+
+.menu a {
+  color: #fff;
+  text-decoration: none;
+  letter-spacing: .5px;
+  padding-bottom: 2px;
+  border-bottom: 2px solid transparent;
+  transition: border-color .2s;
+}
+
+.menu a:hover,
+.menu a.ativo {
+  border-color: var(--rosa-claro);
+}
+
+.conteudo {
+  max-width: 1050px;
+  margin: 40px auto;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 30px;
+  align-items: start;
+}
+
+.projetos,
+.lateral {
+  display: grid;
+  gap: 24px;
+}
+
+.cartao {
+  background: #fde2f1;
+  border: 1px solid var(--rosa-claro);
+  border-radius: 10px;
+  box-shadow: 0 6px 16px rgba(136, 116, 118, 0.12);
+}
+
+.projeto {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  gap: 24px;
+  padding: 24px;
+}
+
+.foto {
+  width: 100%;
+  height: 100%;
+  min-height: 180px;
+  border-radius: 6px;
+  background-color: var(--rosa-claro);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border: 4px solid #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,.1);
+}
+
+.projeto-animexx {
+  background-image: url("https://media.discordapp.net/attachments/1402754651178139663/1578143607326646302/Captura_de_tela_2026-12-03_164704.png?ex=6b132044&is=6b11cec4&hm=e6dcd97a9bf54e63cceeee7f93616d143b7f1397e1b86f75c02600d46846d6fe&format=webp&quality=lossless");
+}
+
+.projeto-dois {
+  background-image: url("https://media.discordapp.net/attachments/1402754651178139663/1578143685005152266/Captura_de_tela_2026-12-03_164859.png?ex=6b132056&is=6b11ced6&hm=c2afde8079cb5c08a988947597b6887666689c746000da330c2a70437675ced6&format=webp&quality=lossless");
+}
+
+.texto time {
+  font-size: .85rem;
+  color: var(--cinza);
+}
+
+.texto h2 {
+  font-family: var(--fonte-titulo);
+  font-weight: 400;
+  font-size: 2.2rem;
+  line-height: 1.1;
+  color: var(--rosa-escuro);
+  margin: 4px 0 8px;
+}
+
+.texto p {
+  font-size: .95rem;
+}
+
+.tags {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 14px 0;
+}
+
+.tags li {
+  background: #f8edf4;
+  color: var(--cinza-escuro);
+  font-size: .8rem;
+  padding: 2px 12px;
+  border-radius: 20px;
+}
+
+.botoes {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.botao {
+  background: var(--rosa-claro);
+  color: var(--rosa-escuro);
+  text-decoration: none;
+  font-size: .85rem;
+  font-weight: 600;
+  padding: 6px 16px;
+  border-radius: 4px;
+  transition: transform .2s, background .2s;
+}
+
+.botao:hover {
+  background: var(--rosa);
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+.botao-cinza {
+  background: #ececee;
+  color: var(--cinza-escuro);
+}
+
+.botao-cinza:hover {
+  background: var(--cinza);
+}
+
+.caixa {
+  padding: 40px 22px 24px;
+  text-align: center;
+  position: relative;
+  font-size: .95rem;
+}
+
+.etiqueta {
+  position: absolute;
+  top: -14px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--rosa-claro);
+  color: var(--rosa-escuro);
+  font-family: var(--fonte-escrita);
+  font-size: 1.3rem;
+  font-weight: 500;
+  padding: 0 24px;
+  border-radius: 4px;
+  white-space: nowrap;
+}
+
+/* foto redonda do perfil */
+ .foto-redonda {
+  content: url("https://media.discordapp.net/attachments/1402754651178139663/1578140144295215115/Screenshot_20261129_164941_Gallery.jpg?ex=6b131d0a&is=6b11cb8a&hm=8efab068d8be46f458293a8d89b078d959fb9d8e982e46d130c49ff2483319d0&format=webp&width=648&height=1024");
+  width: 130px;
+  height: 130px;
+  object-fit: cover;
+  object-position: center 35%;
+  border-radius: 50%;
+  background: var(--rosa-claro);
+  border: 5px solid #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,.1);
+  margin-bottom: 14px;
+}
+
+.lista {
+  list-style: none;
+  text-align: left;
+}
+
+.lista li {
+  padding: 4px 0 4px 22px;
+  position: relative;
+}
+
+.lista li::before {
+  content: "♡";
+  position: absolute;
+  left: 0;
+  color: var(--rosa);
+}
+
+.lista a {
+  text-decoration: none;
+}
+
+.lista a:hover {
+  color: var(--rosa-escuro);
+}
+
+.bilhete {
+  background: #fff;
+  border: 1px dashed var(--rosa);
+  border-radius: 4px;
+  padding: 18px;
+  font-family: var(--fonte-escrita);
+  font-size: 1.2rem;
+  color: var(--cinza-escuro);
+  transform: rotate(-2deg);
+}
+
+.rodape {
+  background: var(--cinza);
+  color: #fff;
+  text-align: center;
+  font-size: .9rem;
+  padding: 18px 20px;
+  border-top: 6px dotted var(--creme);
+}
+
+@media (max-width: 800px) {
+  .conteudo {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 520px) {
+  .projeto {
+    grid-template-columns: 1fr;
+  }
+
+  .foto {
+    min-height: 200px;
+  }
+}
+
