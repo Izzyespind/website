@@ -1,54 +1,60 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+
   <title>meus pequenos projetos</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
   <link href="https://fonts.googleapis.com/css2?family=Sacramento&family=Caveat:wght@500&family=Quicksand:wght@400;500;600&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
   <div class="topo">♡ código feito com carinho</div>
 
   <header class="cabecalho">
     <h1 class="logo">Izzy<br>Little Projects</h1>
-    <p class="subtitulo">pequenos projetos para<br>quem está iniciando na programação</p>
+    <p class="subtitulo">
+      pequenos projetos para<br>
+      quem está iniciando na programação
+    </p>
   </header>
 
   <nav class="menu">
     <a href="#inicio" class="ativo">início</a>
     <a href="#projetos">projetos</a>
-    <a href="#sobre">sobre</a>
+    <a href="#sobre" id="abrirSobre">sobre</a>
     <a href="#stack">stack</a>
     <a href="#contato">contato</a>
   </nav>
-
-  <section class="cartao apresentacao" id="sobre">
-    <div class="foto-redonda" role="img" aria-label="Minha foto"></div>
-
-    <div class="texto">
-      <h3 class="etiqueta">oi, eu sou a Izzy</h3>
-      <p>
-        Sou estudante de programação, no momento estou no segundo ano do ensino médio do Senac e seu curso técnico de informática. Estou aprendendo a programar e desenvolvendo pequenos projetos para praticar e aprimorar minhas habilidades.
-      </p>
-    </div>
-  </section>
 
   <main class="conteudo" id="inicio">
 
     <section class="projetos" id="projetos">
 
       <article class="cartao projeto">
-        <div class="foto projeto-animexx" role="img" aria-label="Imagem do projeto Animexx Resenhaxx"></div>
+
+        <div
+          class="foto projeto-animexx"
+          role="img"
+          aria-label="Imagem do projeto Animexx Resenhaxx">
+        </div>
 
         <div class="texto">
+
           <h2>Animexx Resenhaxx</h2>
-          <p>Site desenvolvido para um evento geek, com cosplay, lojinhas, apresentações, jogos e campeonato de aura.</p>
+
+          <p>
+            Site desenvolvido para um evento geek, com cosplay,
+            lojinhas, apresentações, jogos e campeonato de aura.
+          </p>
 
           <ul class="tags">
             <li>HTML</li>
@@ -60,15 +66,27 @@
             <a href="#" class="botao">ver projeto</a>
             <a href="#" class="botao botao-cinza">github</a>
           </div>
+
         </div>
+
       </article>
 
       <article class="cartao projeto">
-        <div class="foto projeto-dois" role="img" aria-label="Imagem do segundo projeto"></div>
+
+        <div
+          class="foto projeto-dois"
+          role="img"
+          aria-label="Imagem do segundo projeto">
+        </div>
 
         <div class="texto">
+
           <h2>Shooter de Alien Stage</h2>
-          <p>Primeiro projeto de jogo, sendo um shooter com tematica de alien stage.</p>
+
+          <p>
+            Primeiro projeto de jogo, sendo um shooter com
+            temática de Alien Stage.
+          </p>
 
           <ul class="tags">
             <li>HTML</li>
@@ -80,7 +98,9 @@
             <a href="#" class="botao">ver projeto</a>
             <a href="#" class="botao botao-cinza">github</a>
           </div>
+
         </div>
+
       </article>
 
     </section>
@@ -88,6 +108,7 @@
     <aside class="lateral">
 
       <section class="cartao caixa" id="stack">
+
         <h3 class="etiqueta">minha stack</h3>
 
         <ul class="lista">
@@ -96,15 +117,27 @@
           <li>ferramentas: Git, VS Code</li>
           <li>estudando: TypeScript</li>
         </ul>
+
       </section>
 
       <section class="cartao caixa" id="contato">
+
         <h3 class="etiqueta">contato</h3>
 
         <ul class="lista">
-          <li><a href="mailto:Maiaespindulaisadora@exemplo.com">Maiaespindulaisadora@exemplo.com</a></li>
-          <li><a href="https://github.com/Izzyespind" target="_blank">github.com/Izzyespind</a></li>
+          <li>
+            <a href="mailto:Maiaespindulaisadora@exemplo.com">
+              Maiaespindulaisadora@exemplo.com
+            </a>
+          </li>
+
+          <li>
+            <a href="https://github.com/Izzyespind" target="_blank">
+              github.com/Izzyespind
+            </a>
+          </li>
         </ul>
+
       </section>
 
       <p class="bilhete">
@@ -113,10 +146,114 @@
       </p>
 
     </aside>
+
   </main>
 
   <footer class="rodape">
-    © 2026 Isadora Maia Espindula— feito com ♡ e muitas linhas de código
+    © 2026 Isadora Maia Espindula — feito com ♡ e muitas linhas de código
   </footer>
 
+
+  <!-- janela sobre mim -->
+
+  <div class="modal-sobre" id="modalSobre" hidden>
+
+    <div
+      class="janela-sobre"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="tituloSobre">
+
+      <button
+        class="fechar-sobre"
+        id="fecharSobre"
+        aria-label="Fechar janela">
+        &times;
+      </button>
+
+      <h2 class="titulo-sobre" id="tituloSobre">
+        um pouquinho sobre mim ♡
+      </h2>
+
+      <img
+        class="foto-sobre"
+        src="https://media.discordapp.net/attachments/1402754651178139663/1578140144295215115/Screenshot_20261129_164941_Gallery.jpg?ex=6b131d0a&is=6b11cb8a&hm=8efab068d8be46f458293a8d89b078d959fb9d8e982e46d130c49ff2483319d0&format=webp&width=648&height=1024"
+        alt="Minha foto">
+
+      <div class="texto-sobre">
+
+        <p>
+          Oii! Sou a Isadora, mas também pode me chamar de Izzy!
+        </p>
+
+        <p>
+          Sou estudante do ensino médio e do curso técnico de
+          Informática do Senac. Atualmente, estou explorando o mundo
+          da programação, aprendendo novas tecnologias e desenvolvendo
+          pequenos projetos para colocar meus conhecimentos em prática.
+        </p>
+
+        <p>
+          Gosto de experimentar ideias diferentes, criar coisas com
+          identidade própria e transformar o que aprendo em projetos reais.
+        </p>
+
+        <p>
+          Ainda estou no começo da minha jornada, mas quero continuar
+          evoluindo, descobrindo novas possibilidades e aprimorando
+          minhas habilidades!
+        </p>
+
+      </div>
+
+      <p class="assinatura-sobre">
+        feito com carinho ♡
+      </p>
+
+    </div>
+
+  </div>
+
+
+  <script>
+
+    const abrirSobre = document.getElementById("abrirSobre");
+    const modalSobre = document.getElementById("modalSobre");
+    const fecharSobre = document.getElementById("fecharSobre");
+
+    function abrirJanelaSobre(event) {
+      event.preventDefault();
+
+      modalSobre.hidden = false;
+      document.body.style.overflow = "hidden";
+
+      fecharSobre.focus();
+    }
+
+    function fecharJanelaSobre() {
+      modalSobre.hidden = true;
+      document.body.style.overflow = "";
+
+      abrirSobre.focus();
+    }
+
+    abrirSobre.addEventListener("click", abrirJanelaSobre);
+
+    fecharSobre.addEventListener("click", fecharJanelaSobre);
+
+    modalSobre.addEventListener("click", function(event) {
+      if (event.target === modalSobre) {
+        fecharJanelaSobre();
+      }
+    });
+
+    document.addEventListener("keydown", function(event) {
+      if (event.key === "Escape" && !modalSobre.hidden) {
+        fecharJanelaSobre();
+      }
+    });
+
+  </script>
+
 </body>
+</html>

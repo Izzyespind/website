@@ -1,5 +1,6 @@
 
-/* ---------- 1. cores e fontes ---------- */
+/* cores */
+
 :root {
   --creme: #fdf6f2;
   --rosa-claro: #ffd8f3;
@@ -14,7 +15,9 @@
   --fonte-texto: "Quicksand", sans-serif;
 }
 
-/* ---------- 2. estrutura e responsividade ---------- */
+
+/* estrutura */
+
 * {
   box-sizing: border-box;
   margin: 0;
@@ -26,15 +29,54 @@ body {
   color: var(--cinza-texto);
   line-height: 1.6;
   background-color: var(--creme);
+
   background-image:
     linear-gradient(rgba(228, 22, 108, 0.12) 1px, transparent 1px),
     linear-gradient(90deg, rgba(143, 91, 95, 0.12) 1px, transparent 1px);
+
   background-size: 28px 28px;
 }
 
 a {
   color: inherit;
 }
+
+
+/* kuromi */
+
+body::before {
+  content: "";
+  position: fixed;
+  top: 110px;
+  right: 35px;
+  width: 210px;
+  height: 230px;
+
+  background-image: url("https://thumb.wikimedia.org/wikipedia/en/thumb/0/04/Kuromi_render.png/250px-Kuromi_render.png");
+
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  opacity: 0.9;
+  pointer-events: none;
+  z-index: 2;
+}
+
+
+/* organização */
+
+.topo,
+.cabecalho,
+.menu,
+.conteudo,
+.rodape {
+  position: relative;
+  z-index: 1;
+}
+
+
+/* topo */
 
 .topo {
   background: var(--rosa-claro);
@@ -62,13 +104,19 @@ a {
   color: var(--cinza-escuro);
 }
 
+
+/* menu */
+
 .menu {
   background: var(--cinza);
+
   display: flex;
   justify-content: center;
   flex-wrap: wrap;
+
   gap: 10px 40px;
   padding: 16px 20px;
+
   border-bottom: 6px dotted var(--creme);
 }
 
@@ -76,8 +124,10 @@ a {
   color: #fff;
   text-decoration: none;
   letter-spacing: .5px;
+
   padding-bottom: 2px;
   border-bottom: 2px solid transparent;
+
   transition: border-color .2s;
 }
 
@@ -86,10 +136,14 @@ a {
   border-color: var(--rosa-claro);
 }
 
+
+/* conteúdo principal */
+
 .conteudo {
   max-width: 1050px;
   margin: 40px auto;
   padding: 0 20px;
+
   display: grid;
   grid-template-columns: 1fr 300px;
   gap: 30px;
@@ -102,10 +156,14 @@ a {
   gap: 24px;
 }
 
+
+/* cartões */
+
 .cartao {
   background: #fde2f1;
   border: 1px solid var(--rosa-claro);
   border-radius: 10px;
+
   box-shadow: 0 6px 16px rgba(136, 116, 118, 0.12);
 }
 
@@ -116,15 +174,21 @@ a {
   padding: 24px;
 }
 
+
+/* imagens dos projetos */
+
 .foto {
   width: 100%;
   height: 100%;
   min-height: 180px;
+
   border-radius: 6px;
   background-color: var(--rosa-claro);
+
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
+
   border: 4px solid #fff;
   box-shadow: 0 2px 8px rgba(0,0,0,.1);
 }
@@ -137,6 +201,9 @@ a {
   background-image: url("https://media.discordapp.net/attachments/1402754651178139663/1578143685005152266/Captura_de_tela_2026-12-03_164859.png?ex=6b132056&is=6b11ced6&hm=c2afde8079cb5c08a988947597b6887666689c746000da330c2a70437675ced6&format=webp&quality=lossless");
 }
 
+
+/* textos */
+
 .texto time {
   font-size: .85rem;
   color: var(--cinza);
@@ -147,6 +214,7 @@ a {
   font-weight: 400;
   font-size: 2.2rem;
   line-height: 1.1;
+
   color: var(--rosa-escuro);
   margin: 4px 0 8px;
 }
@@ -155,21 +223,31 @@ a {
   font-size: .95rem;
 }
 
+
+/* tags */
+
 .tags {
   list-style: none;
+
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
+
   margin: 14px 0;
 }
 
 .tags li {
   background: #f8edf4;
   color: var(--cinza-escuro);
+
   font-size: .8rem;
   padding: 2px 12px;
+
   border-radius: 20px;
 }
+
+
+/* botões */
 
 .botoes {
   display: flex;
@@ -180,11 +258,14 @@ a {
 .botao {
   background: var(--rosa-claro);
   color: var(--rosa-escuro);
+
   text-decoration: none;
   font-size: .85rem;
   font-weight: 600;
+
   padding: 6px 16px;
   border-radius: 4px;
+
   transition: transform .2s, background .2s;
 }
 
@@ -203,6 +284,9 @@ a {
   background: var(--cinza);
 }
 
+
+/* caixas laterais */
+
 .caixa {
   padding: 40px 22px 24px;
   text-align: center;
@@ -215,29 +299,42 @@ a {
   top: -14px;
   left: 50%;
   transform: translateX(-50%);
+
   background: var(--rosa-claro);
   color: var(--rosa-escuro);
+
   font-family: var(--fonte-escrita);
   font-size: 1.3rem;
   font-weight: 500;
+
   padding: 0 24px;
   border-radius: 4px;
   white-space: nowrap;
 }
 
-/* foto redonda do perfil */
- .foto-redonda {
+
+/* perfil */
+
+.foto-redonda {
   content: url("https://media.discordapp.net/attachments/1402754651178139663/1578140144295215115/Screenshot_20261129_164941_Gallery.jpg?ex=6b131d0a&is=6b11cb8a&hm=8efab068d8be46f458293a8d89b078d959fb9d8e982e46d130c49ff2483319d0&format=webp&width=648&height=1024");
+
   width: 130px;
   height: 130px;
+
   object-fit: cover;
   object-position: center 35%;
+
   border-radius: 50%;
   background: var(--rosa-claro);
+
   border: 5px solid #fff;
   box-shadow: 0 2px 8px rgba(0,0,0,.1);
+
   margin-bottom: 14px;
 }
+
+
+/* listas */
 
 .lista {
   list-style: none;
@@ -264,25 +361,183 @@ a {
   color: var(--rosa-escuro);
 }
 
+
+/* bilhete */
+
 .bilhete {
   background: #fff;
   border: 1px dashed var(--rosa);
   border-radius: 4px;
+
   padding: 18px;
+
   font-family: var(--fonte-escrita);
   font-size: 1.2rem;
   color: var(--cinza-escuro);
+
   transform: rotate(-2deg);
 }
+
+
+/* janela sobre mim */
+
+.modal-sobre {
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+
+  background: rgba(85, 75, 85, 0.55);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 20px;
+
+  backdrop-filter: blur(4px);
+}
+
+.modal-sobre[hidden] {
+  display: none;
+}
+
+.janela-sobre {
+  position: relative;
+
+  width: 100%;
+  max-width: 600px;
+  max-height: 85vh;
+
+  overflow-y: auto;
+
+  background: #fde2f1;
+  border: 2px solid var(--rosa-claro);
+  border-radius: 12px;
+
+  padding: 35px;
+
+  text-align: center;
+
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.2);
+
+  animation: aparecerSobre 0.3s ease;
+}
+
+
+/* animação da janela */
+
+@keyframes aparecerSobre {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+/* título da janela */
+
+.titulo-sobre {
+  font-family: var(--fonte-titulo);
+  font-size: 2.7rem;
+  font-weight: 400;
+
+  color: var(--rosa-escuro);
+
+  margin-bottom: 18px;
+}
+
+
+/* foto da janela */
+
+.foto-sobre {
+  width: 135px;
+  height: 135px;
+
+  object-fit: cover;
+  object-position: center 35%;
+
+  border-radius: 50%;
+  border: 5px solid white;
+
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+
+  margin-bottom: 20px;
+}
+
+
+/* texto da janela */
+
+.texto-sobre {
+  text-align: left;
+
+  font-size: .95rem;
+  line-height: 1.8;
+
+  color: var(--cinza-texto);
+}
+
+.texto-sobre p {
+  margin-bottom: 14px;
+}
+
+
+/* assinatura */
+
+.assinatura-sobre {
+  font-family: var(--fonte-escrita);
+  font-size: 1.4rem;
+
+  color: var(--rosa-escuro);
+
+  margin-top: 18px;
+}
+
+
+/* botão fechar */
+
+.fechar-sobre {
+  position: absolute;
+  top: 10px;
+  right: 16px;
+
+  background: transparent;
+  border: none;
+
+  color: var(--rosa-escuro);
+  font-size: 2rem;
+
+  cursor: pointer;
+
+  transition: transform 0.2s;
+}
+
+.fechar-sobre:hover {
+  transform: scale(1.2);
+  color: var(--cinza-escuro);
+}
+
+
+/* rodapé */
 
 .rodape {
   background: var(--cinza);
   color: #fff;
+
   text-align: center;
   font-size: .9rem;
+
   padding: 18px 20px;
+
   border-top: 6px dotted var(--creme);
 }
+
+
+/* tablets */
 
 @media (max-width: 800px) {
   .conteudo {
@@ -290,7 +545,11 @@ a {
   }
 }
 
+
+/* celulares */
+
 @media (max-width: 520px) {
+
   .projeto {
     grid-template-columns: 1fr;
   }
@@ -298,5 +557,32 @@ a {
   .foto {
     min-height: 200px;
   }
-}
 
+  body::before {
+    width: 90px;
+    height: 120px;
+
+    right: 5px;
+    bottom: 5px;
+
+    opacity: 0.55;
+  }
+
+  .janela-sobre {
+    padding: 30px 22px;
+    max-height: 88vh;
+  }
+
+  .titulo-sobre {
+    font-size: 2.2rem;
+  }
+
+  .foto-sobre {
+    width: 120px;
+    height: 120px;
+  }
+
+  .texto-sobre {
+    font-size: .9rem;
+  }
+}
